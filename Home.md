@@ -138,7 +138,7 @@ The resource usage for the various DSPBA design blocks targeted to Arria 10, 10A
 
 System integration where 4C2T2R radio can be plugged in is depicted below.
 
-![System Integration](https://github.com/OpenSourceRemoteRadio/4C2T2R-Radio/blob/master/doc/images/system_integration.png)
+![System Integration](https://github.com/OpenSourceRemoteRadio/4C2T2R-Radio/blob/master/doc/images/system_integration.jpg)
 
 The Valid and Channel signals will be filled by HPS through local bus. Whereas The Data will be filled by the HPS from DDR3 to Pattern FIFO through MSGDMA interface. MSGDMA is interfaced with DSPBA via Avalon streaming interface. While filling data at FIFO, Avalon ST data is converted as Avalon MM data. A control logic will be there in DSPBA to read the data from FIFO, based on Valid and channel information present in the Pattern Buffer. Finally, the Valid, channel and Data all together aligned and sent to DUC. The Data, Valid and Channel information from DUC is bit combined and sent to uplink line up. The Data, Valid and Channel information from the output of uplink module is fetched to HPS through MSGDMA interface and validated.
 
